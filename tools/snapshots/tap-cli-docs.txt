@@ -37,6 +37,8 @@ taptap-cli update
 查看预约、测试或上线所需的资质，补充材料并跟进审核。
 数据表现
 查看下载、转化、销售、评价和论坛活跃等数据。
+预约里程碑
+设置预约人数目标与对应奖励，提交审核并核对玩家页展示。
 签到活动
 配置签到时间、每日奖励和集卡，准备库存并提交审核。
 活动或公告
@@ -87,6 +89,7 @@ taptap-cli app precheck-review --dev-id <developerId> --app-id <appId> --data @r
 核对预检提示、协议要求和上线方式后，使用 --yes 正式提交；release_schedule 必须与预检传入的完全相同。提交后可查询审核状态；预检通过不代表正式审核一定通过。
 taptap-cli app submit-review --dev-id <developerId> --app-id <appId> --data @review-submit.json --idempotency-key <submit-key> --yes
 下一步
+遇到登录、上传或提审问题时，可查看常见问题。
 命令参考
 查看全局参数、认证、AI 能力说明、命令树、错误说明和上传命令。
 AI 能力参考

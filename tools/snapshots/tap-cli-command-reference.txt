@@ -100,7 +100,7 @@ taptap-cli skills list
 | --- | --- | --- |
 | `--dev-id ` | 指定开发者主体。多数业务能力都需要。 | |
 | `--app-id ` | 指定游戏上下文。应用资料、包体、审核相关能力通常都需要。 | |
-| `--data ''` | 显式传入 JSON 参数；支持三种写法：内联 JSON、`-` 从 stdin 读取、`@file` 从文件读取。其中字段会作为业务参数提交给命令。`@file` 的路径必须在当前工作目录内，解析后越界的绝对路径或 `..` 会被拒绝。 | |
+| `--data ''` | 显式传入 JSON 参数；支持三种写法：内联 JSON、`-` 从 stdin 读取、`@file` 从文件读取。其中字段会作为业务参数提交给命令。`@file` 支持当前工作目录及子目录内的相对路径或绝对路径；`..` 和符号链接解析后也不能越出工作目录。 | |
 | `--locale <语言环境>` | 指定语言环境，例如中文或英文。 | |
 ## 上传命令
 按用途选择图片和视频上传命令；游戏素材库、游戏资料与论坛内容使用不同的上传入口。APK、PC 包、H5 zip 和 Tap 小游戏 zip 使用独立上传命令。它们都是写操作：先用 `--dry-run` 预览，确认后追加 `--yes`。Tap 小游戏 zip 使用 `taptap-cli upload-mini-app-package`，上传成功后再查询解析状态。
@@ -116,7 +116,7 @@ taptap-cli skills list
 | `taptap-cli upload-pc-package --dev-id --app-id --launch-exe --version --yes` | 上传 Windows / PC 包。`--launch-exe`（启动的可执行文件路径）和 `--version`（包版本）为必填。不指定分支时会根据游戏配置选择；旧版默认包使用 `0`，已开通分支包的游戏使用 `1`（游戏本体）或 `2`（启动器）。 | |
 | `taptap-cli upload-h5-package --dev-id --app-id --yes` | 上传 H5 zip 并创建 H5 版本；支持 `--screen-orientation 0\|1`。 | |
 | `taptap-cli upload-mini-app-package --dev-id --app-id --yes` | 上传并解析 Tap 小游戏包；上传成功不等于已创建开发版本或已绑定包体。 | |
-| `taptap-cli package-management list-mini-app-packages --dev-id --app-id --data '{"page":1,"page_size":20}'` | 查询小游戏包体列表。先运行 `package-management get-available-package-types` 确认当前游戏支持的包体类型。 | |
+| `taptap-cli package-management list-mini-app-packages --dev-id --app-id --data '{"page":1,"page_size":20}'` | 查询小游戏包体列表。成功返回空列表也表示小游戏能力已开通。 | |
 ```bash
 taptap-cli upload ./icon.png --dev-id --app-id --idempotency-key --dry-run
 taptap-cli upload-video ./trailer.mp4 --dev-id --app-id --scene trailer --yes
