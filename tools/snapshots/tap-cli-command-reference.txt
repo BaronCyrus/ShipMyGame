@@ -60,6 +60,7 @@ taptap-cli overview
 taptap-cli app +list --dev-id --kw
 taptap-cli app +select --dev-id --app-id
 ```
+选好厂商后，可用 `member` 命令导出成员名册、核对游戏权限和分配角色。[厂商成员与权限](https://developer.taptap.cn/v3/cli/skills/taptap-member/)
 ## 命令发现与执行
 通过顶层帮助、业务域帮助和 `schema` 发现当前能力，再使用 ` ` 执行业务动作。`aliases` 用来查看稳定快捷命令，`completion` 用来生成终端自动补全脚本。
 ### 命令树
@@ -161,7 +162,7 @@ AI 能力说明（Skill）随 CLI 一起提供，与当前 CLI 版本严格对�
 ### 是否成功
 `ok` 为 `true` 表示成功，为 `false` 表示失败。脚本判断成败时看这个字段和退出码，不要靠返回内容里是否有 `data` 判断。
 ### 错误分类
-`error.type` 是 9 类稳定错误分类，`error.subtype` 是更具体的稳定原因。恢复提示放在 `error.hint`，参数错误还可能包含 `error.param` / `error.params`。
+`error.type` 是 10 类稳定错误分类，`error.subtype` 是更具体的稳定原因。新增分类是增量变化：遇到未知 `type` 时按通用失败处理（看进程退出码），不要假设分类名和退出码集合是固定的。恢复提示放在 `error.hint`，参数错误还可能包含 `error.param` / `error.params`。
 | 错误分类 | 含义 |
 | --- | --- |
 | `validation` | 参数或命令用法不合法 |
@@ -170,6 +171,7 @@ AI 能力说明（Skill）随 CLI 一起提供，与当前 CLI 版本严格对�
 | `config` | 本地配置缺失或未绑定 |
 | `network` | DNS、超时、拒绝连接或传输失败 |
 | `api` | TapTap API 返回业务或服务端错误 |
+| `compatibility` | CLI 与服务端契约版本不一致；服务端要求更新 CLI，升级后再重试 |
 | `policy` | 内容安全或安全挑战阻断 |
 | `internal` | CLI 内部契约或解码错误 |
 | `confirmation` | 高风险动作缺少 `--yes`，subtype 为 `confirmation_required` |
@@ -184,6 +186,7 @@ AI 能力说明（Skill）随 CLI 一起提供，与当前 CLI 版本严格对�
 | `5` | CLI 内部错误 |
 | `6` | 内容安全或安全策略阻断 |
 | `10` | 高风险操作需要 `--yes` 确认 |
+| `11` | 当前 CLI 版本低于服务端最低版本，需要执行 `taptap-cli update` |
 ## 诊断与版本
 快速确认当前安装的 CLI 版本、脚本兼容版本和发布渠道。CLI 版本表示安装的软件版本；脚本兼容版本表示 JSON 返回格式、错误分类和命令含义是否仍与自动化脚本兼容。普通使用只需关注 CLI 版本，编写脚本或接入自动化流程时再关注脚本兼容版本。
 ### 命令
