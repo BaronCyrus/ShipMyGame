@@ -85,9 +85,9 @@ Google Play Developer API 包含多个专用 API，可让您对自己的应用�
 Reply to Reviews API
 允许您查看用户对您应用的反馈并回复相应反馈。
 Voided Purchases API
-允许您在用户将某次购买作废后，撤销其对相关应用内商品的访问权限。
+允许您在用户的购买已作废后，撤销其对相关应用内商品的访问权限。
 客户端库
 我们已提供客户端库，供您以编程方式访问 REST API。如需了解详情，请参阅客户端库和代码示例。
 如未另行说明，那么本页面中的内容已根据知识共享署名 4.0 许可获得了许可，并且代码示例已根据 Apache 2.0 许可获得了许可。有关详情，请参阅 Google 开发者网站政策。Java 是 Oracle 和/或其关联公司的注册商标。
-最后更新时间 (UTC)：2026-11-18。
-[[["易于理解","easyToUnderstand","thumb-up"],["解决了我的问题","solvedMyProblem","thumb-up"],["其他","otherUp","thumb-up"]],[["没有我需要的信息","missingTheInformationINeed","thumb-down"],["太复杂/步骤太多","tooComplicatedTooManySteps","thumb-down"],["内容需要更新","outOfDate","thumb-down"],["翻译问题","translationIssue","thumb-down"],["示例/代码问题","samplesCodeIssue","thumb-down"],["其他","otherDown","thumb-down"]],["最后更新时间 (UTC)：2026-11-18。"],[],["To access the Google Play Developer API, begin by creating a Google Cloud Project and enabling the Google Play Developer API within it. Then, configure access via a service account for secure server-side access, or an OAuth client for individual user access. For service accounts, create one in Google Cloud Console and invite it as a user in Google Play Console, granting necessary permissions. For OAuth clients, create an OAuth consent screen and then an OAuth client ID. Finally, you can retrieve your unique developer id from the Google Play Console URL.\n"]]
+最后更新时间 (UTC)：2026-12-04。
+[[["易于理解","easyToUnderstand","thumb-up"],["解决了我的问题","solvedMyProblem","thumb-up"],["其他","otherUp","thumb-up"]],[["没有我需要的信息","missingTheInformationINeed","thumb-down"],["太复杂/步骤太多","tooComplicatedTooManySteps","thumb-down"],["内容需要更新","outOfDate","thumb-down"],["翻译问题","translationIssue","thumb-down"],["示例/代码问题","samplesCodeIssue","thumb-down"],["其他","otherDown","thumb-down"]],["最后更新时间 (UTC)：2026-12-04。"],[],["To access the Google Play Developer API, begin by creating a Google Cloud Project and enabling the Google Play Developer API within it. Then, configure access via a service account for secure server-side access, or an OAuth client for individual user access. For service accounts, create one in Google Cloud Console and invite it as a user in Google Play Console, granting necessary permissions. For OAuth clients, create an OAuth consent screen and then an OAuth client ID. Finally, you can retrieve your unique developer id from the Google Play Console URL.\n"]]

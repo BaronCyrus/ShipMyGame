@@ -196,18 +196,17 @@ AI 能力说明（Skill）随 CLI 一起提供，与当前 CLI 版本严格对�
 | `taptap-cli version --format json` | 这是默认格式，与省略 `--format json` 的结果相同；只有 JSON 返回格式、错误分类或命令含义发生不兼容变化时，脚本兼容版本的主版本号才会变化。 | |
 | `taptap-cli --version` | 只输出一行纯文本版本号，不包含脚本兼容版本；脚本需要结构化版本信息时改用 `taptap-cli version`。 | |
 | `taptap-cli doctor [--offline] [--json]` | 检查本地配置、凭证、服务健康状态、协议版本和认证身份；`--offline` 只检查本地状态。 | |
-| `taptap-cli status / auth status` | `status` 检查服务元数据和能力目录；`auth status` 查看当前服务地址、本地登录凭证是否存在与是否有效、profile 和配置文件路径。 | |
+| `taptap-cli status / auth status` | `status` 检查服务元数据和能力目录；`auth status` 查看当前服务地址、本地登录凭证是否存在与是否有效，以及配置文件路径。 | |
 | `taptap-cli task +list\|+get\|+resume\|+cancel` | 查看、恢复或停止本地跟踪的长耗时上传任务。 | |
 | `taptap-cli event list\|schema\|consume\|status\|stop` | 发现事件类型、查看事件 schema、消费实时事件，并管理本机事件总线进程。 | |
 ## 配置与运行策略
 | 命令 | 用法与限制 |
 | --- | --- |
-| `taptap-cli profile list` | 列出本地 profile；支持 --json。 |
-| `taptap-cli profile current` | 查看当前 profile；支持 --json。 |
-| `taptap-cli profile add ` | 创建命名 profile。不会代替登录授权。 |
-| `taptap-cli profile use ` | 切换当前本地 profile；先用 profile list 核对名称。 |
-| `taptap-cli profile rename ` | 重命名本地 profile。 |
-| `taptap-cli profile remove ` | 删除指定本地 profile；操作前确认目标及其影响。 |
+| `taptap-cli profile list` | 以 JSON 数组列出本地配置。 |
+| `taptap-cli profile add --name [--use]` | 创建命名配置。加 `--use` 可同时切换到该配置。 |
+| `taptap-cli profile use ` | 按名称切换配置。用 `taptap-cli profile use -` 切回上一个配置。 |
+| `taptap-cli profile rename ` | 重命名本地配置。 |
+| `taptap-cli profile remove ` | 删除本地配置及其保存的凭据。 |
 | `taptap-cli config policy show` | 查看当前加载的策略快照，不修改策略。 |
 | `taptap-cli config plugins show` | 查看已加载的插件贡献，不安装或修改插件。 |
 | `taptap-cli config command inspect --argv-json ` | 检查命令参数数组的分类，不执行该命令。传 JSON 字符串数组，不是完整 shell 字符串。 |
@@ -226,24 +225,12 @@ AI 能力说明（Skill）随 CLI 一起提供，与当前 CLI 版本严格对�
 | `taptap-cli event consume ` | 连接本机事件总线，必要时启动总线，以 NDJSON 持续输出。使用 --app-id 指定游戏、重复 --param key=value 传参；可用 --max-events、--timeout 限制运行，--jq 过滤，--output-dir 写入相对目录。 |
 | `taptap-cli event status` | 查看总线 PID、运行时间和消费者；可用 --app-id 过滤，--json 输出。--fail-on-orphan 检测到孤立总线时返回退出码 2。 |
 | `taptap-cli event stop` | 必须选择 --app-id 或 --all；先用 --dry-run 查看影响。--force 会允许停止活跃消费者，并在关闭超时后强制终止进程；有拒绝或错误时退出码为 2。 |
-## 个人机器人与问题反馈
+## 问题反馈
 | 命令 | 用法与限制 |
 | --- | --- |
-| `taptap-cli official-bot status` | 查看个人机器人绑定 ID 与 epoch，不代表游戏官方消息推送额度。 |
-| `taptap-cli official-bot get-content` | 读取机器人内容；--data 仅接受 -（stdin）或 @path，单次请求。具体请求需符合机器人协议。 |
-| `taptap-cli official-bot reply` | 发送机器人回复，属于写操作；--data 仅接受 - 或 @path。先确认目标和回复正文，不能把它当作只读预览。 |
 | `taptap-cli feedback ` | 向 CLI 团队提交问题；--dry-run 仅预览，--command、--error 可附带失败命令与错误分类，--trigger 指定触发原因。不要包含 token、cookie 或未公开材料；提交不保证逐条回复。 |
-## npm 安装向导与机器人监听
-以下入口由 npm 包提供，不属于原生二进制的业务目录。机器人监听需要 Node.js 22.13+ LTS（或更新 LTS）的内置 SQLite 和可选依赖 ws。监听与自动回复会启动本地进程；启用回复前先确认机器人、模型和权限。
+## npm 安装向导
 | 命令 | 用法与限制 |
 | --- | --- |
 | `taptap-cli install` | 启动 npm 安装向导，检查或安装 CLI、同步 Skill，并引导登录授权；需要交互终端和相应安装权限。 |
-| `taptap-cli bot list` | 列出当前账号的机器人；可用 --profile 指定账号配置。 |
-| `taptap-cli bot models --agent ` | 列出 codex 或 cindy 的可用模型；首次自动回复前由用户确认模型 ID。 |
-| `taptap-cli bot codex-login` | 授权本机 Codex，按交互提示完成。 |
-| `taptap-cli bot cindy-login` | 授权 TapTap Bot 连接本机 Cindy，按交互提示完成。 |
-| `taptap-cli bot connect --bot ` | 连接指定机器人。启用回复须显式 --reply --agent codex 或 cindy，首次还需 --model；--workspace 指定工作目录，--allow-workspace-write 必须同时有 --reply 和 --workspace，Cindy 仅支持文字回复。切换模型前先 stop。签发结果不明时先核对绑定，不自动重复签发。 |
-| `taptap-cli bot status` | 查看全部本地机器人实例状态。 |
-| `taptap-cli bot events --bot ` | 查看最近事件及回复回执；--limit 控制条数。 |
-| `taptap-cli bot stop --bot ` | 停止指定本地机器人实例。 |
 Source: https://developer.taptap.cn/v3/cli/command-reference/index.mdx

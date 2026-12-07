@@ -16,6 +16,10 @@ taptap-cli version
 登录以将 CLI 连接到你的 TapTap 开发者账号：
 taptap-cli auth login
 运行命令后，打开 CLI 返回的 TapTap 登录链接并完成授权。CLI 会在本地保存凭据，供后续创建游戏、上传素材、发布和运营操作使用。
+如果你有多个 TapTap 账号，可以在同一台电脑上分别保存它们的登录凭据。例如，给工作室账号取一个本地名称 studio，再用该账号打开授权链接完成登录。
+taptap-cli profile add --name studio
+taptap-cli --profile studio auth login
+以后只想用工作室账号执行一条命令时，加上 --profile studio 即可。要把它设为后续命令的默认账号，运行 taptap-cli profile use studio。查看账号配置命令
 安装 AI Skills
 AI 能力说明（Skill）随 CLI 一起提供，与当前 CLI 版本严格对应；CLI 更新时会一并同步。查看已同步的 Skill：
 taptap-cli skills list
