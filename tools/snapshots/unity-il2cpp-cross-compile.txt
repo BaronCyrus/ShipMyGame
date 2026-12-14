@@ -1,7 +1,4 @@
 Introduction to IL2CPP • IL2CPP scripting back end • 6000.3 • Unity Editor
-Introduction to IL2CPP
-Understand IL2CPP's role in Unity script compilation and how it works.
-Read time 4 minutes
 IL2CPP (Intermediate Language To C++) is Unity's custom, ahead-of-time (AOT) scripting back end, which was originally developed for platforms that don't support Mono and just-in-time (JIT) compilation, such as iOS. IL2CPP converts IL (Intermediate Language) to C++, and compiles it into platform-specific native code, which is then packaged with your application in the standard format for the target platform, such as APK/AAB, iOS app bundle, or Windows executable and DLLs.
 IL2CPP is supported on all platforms and can offer several benefits over the Mono scripting back end, including improved performance and shorter startup times. However, the need to include machine code in built applications generally increases both the build time and the size of the final built application.
 IL2CPP supports the debugging of managed code in the same way as the Mono. For more information, refer to Debugging C# code in Unity.
@@ -9,23 +6,11 @@ Building a project with IL2CPP
 To build a project with IL2CPP, you must have Il2CPP installed as part of your Unity installation. You can select IL2CPP as an optional module when you first install a version of Unity, or add IL2CPP support to an existing installation through the Unity Hub. For more information, refer to Installing the Unity Hub and Add modules to the Unity Editor.
 IL2CPP also requires some systems native to the target platform to generate the C++ code. This means that cross-compilation is generally not supported and to build an IL2CPP Player for a particular target platform you must build from an Editor running on the same platform. For example, to build a macOS Player with IL2CPP, you must build on macOS. The exception to this is Linux, where building Linux Players on other desktop platforms is supported. For more information, refer to Linux IL2CPP cross-compiler.
 You can change the scripting back end Unity uses to build your application in one of two ways:
-Through the
-Player Settings
-?
-menu in the Editor. Perform the following steps to change the scripting back end through the Player Settings menu:
-Go to Edit >
-Project Settings
-?
-.
+Through the Player Settings menu in the Editor. Perform the following steps to change the scripting back end through the Player Settings menu:
+Go to Edit > Project Settings.
 Click on the Player Settings button to open the Player settings for the current platform in the Inspector.
 Navigate to the Configuration section heading under the Other Settings sub-menu.
-Click on the
-Scripting Backend
-?
-dropdown menu, then select
-IL2CPP
-?
-.
+Click on the Scripting Backend dropdown menu, then select IL2CPP.
 You can also open the Player Settings menu from the Build Profiles window; go to File > Build Profiles and click on the Player Settings tab.
 Through the Editor scripting API. Use the
 PlayerSettings.SetScriptingBackend

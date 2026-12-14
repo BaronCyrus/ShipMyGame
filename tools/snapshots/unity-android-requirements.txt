@@ -1,7 +1,4 @@
 Android requirements and compatibility • Introducing Android • 6000.0 • Unity Editor
-Android requirements and compatibility
-Lists requirements for Android development in Unity and Unity feature compatibility on Android devices.
-Read time 5 minutes
 Before you begin to develop an Android application in Unity, check Unity’s requirements and compatibility information for Android to make sure you’re aware of any limitations for developing a Unity application for this platform.
 Android support
 Unity supports Android 6.0 (API level 23) and above. For more information, refer to AndroidSdkVersions.
@@ -42,10 +39,7 @@ The standard texture compression formats on Android are Ericsson Texture Compres
 A subset of Android devices support the DXT and PVRTC texture compression formats. These formats support textures with an alpha channel as well as high compression rates or high image quality. For digital distribution services that filter content based on texture compression format, it is best practice to create separate builds of your application for each texture compression format.
 There are two ways to change the default texture compression format for your application:
 In Android Player Settings with the Texture compression formats setting. For more information, refer to texture compression targeting.
-In Android build settings with the
-Texture Compression
-?
-setting. The default value for this is Use Player Settings.
+In Android build settings with the Texture Compression setting. The default value for this is Use Player Settings.
 The value you set in build settings has priority over the one you set in Player Settings. Use it to change the texture compression format for a particular build.
 You can also customize the texture compression format for individual textures. The value you set for an individual texture overrides the default texture compression format value. For information on how to change the texture format of individual textures, see Texture Importer.
 Playing video files

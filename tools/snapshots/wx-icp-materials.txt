@@ -39,11 +39,11 @@
 [
 [
 "主体负责人必须是法定代表人",
-"天津、内蒙古、陕西、宁夏、湖北、湖南、河南、上海、江西、贵州、重庆、云南、浙江、\n西藏、广西、福建、黑龙江、河北、青海、辽宁(从事金融业务）、山东(非政府机关、事业单位）、山西（非政府机关、事业单位）、广东(非政府机关、事业单位、群团组织、大型国企央企）、新疆(非政府机关、事业单位）、四川(个体工商户)"
+"天津、内蒙古、陕西、宁夏、湖北、湖南、河南、上海、江西、贵州、重庆、云南、浙江、\n西藏、广西、福建、黑龙江、河北、青海、辽宁(从事金融业务）、山东(非政府机关、事业单位）、山西（非政府机关、事业单位）、广东(非政府机关、事业单位、群团组织、大型国企央企）、新疆(非政府机关、事业单位）"
 ],
 [
 "主体负责人可以不是法定代表人，需提供授权书",
-"吉林、甘肃、江苏、安徽、山东(政府机关、事业单位）、山西（政府机关、事业单位）、广东(事业单位、群团组织、大型国企央企）、新疆(政府机关、事业单位）、四川(非政府机关、事业单位、个体工商户)"
+"吉林、甘肃、江苏、安徽、山东(政府机关、事业单位）、山西（政府机关、事业单位）、广东(事业单位、群团组织、大型国企央企）、新疆(政府机关、事业单位）、四川（非政府机关、事业单位）"
 ],
 [
 "主体负责人可以不是法定代表人，不需提供授权书",
@@ -95,7 +95,7 @@
 [
 [
 "![](https://res.wx.qq.com/op_res/v7_y6Yr7LXwK_3bJ3DLQuGVXAaYgghj9JNN32_xhxZIs9T4x7sgOP5bA81fOBv-pkxL_AlUqIqdFO06hoAHgmw)",
-"1. 单位法定代表人签名（需手写正楷签名，接受签名章，不接受连笔签）。\n\n2. 加盖单位公章（不接受合同章、项目章等）。若个体工商户无公章，需要主体负责人手写日期+签名+身份证号码，并备注个体工商户无公章。\n\n3. 填写日期应与提交备案日期一致，签署半年内办理ICP核准手续有效(以提交核准申请之日算)。"
+"1. 单位法定代表人签名（需手写正楷签名，接受签名章，不接受连笔签）。\n\n2. 加盖单位公章（不接受合同章、项目章等）。若个体工商户无公章，需要主体负责人手写日期+签名，并备注个体工商户无公章。\n\n3. 填写日期应与提交备案日期一致，签署半年内办理ICP核准手续有效(以提交核准申请之日算)。"
 ]
 ]
 ```
@@ -184,7 +184,7 @@
 ```
 ### 3.贵州
 #### 1） 贵州省小程序不涉及前置审批的承诺书
-若服务内容标识和小程序名称不涉及前置审批相关内容，仅单位名称、经营范围涉及[前置审批关键字](/miniprogram/product/record/record_faq.md#_1%E3%80%81%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%A4%87%E6%A1%88%E5%85%A5%E5%8F%A3%E6%8F%90%E7%A4%BA%EF%BC%9A%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%98%B5%E7%A7%B0%E5%8C%85%E5%90%AB%E5%89%8D%E7%BD%AE%E5%AE%A1%E6%89%B9%E7%9B%B8%E5%85%B3%E5%86%85%E5%AE%B9%EF%BC%8C%E8%AF%B7%E8%BF%9B%E8%A1%8C%E4%BF%AE%E6%94%B9%EF%BC%9F)，可提供如下承诺书。若单位名称、经营范围涉及宗教和新闻单位必须提供资质。[下载模板](https://res.wx.qq.com/op_res/UJb3s5LQyYqUnIA2BsPdgrnpTfeC1CpyDxhZknOlKfRPIXv24Fl59Xth-Ah1jWaihsn2E-WVmYgJRtcbnWFbdQ)
+若服务内容标识和小程序名称不涉及前置审批相关内容，仅单位名称、经营范围涉及[前置审批关键字](record_faq#_1%E3%80%81%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%A4%87%E6%A1%88%E5%85%A5%E5%8F%A3%E6%8F%90%E7%A4%BA%EF%BC%9A%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%98%B5%E7%A7%B0%E5%8C%85%E5%90%AB%E5%89%8D%E7%BD%AE%E5%AE%A1%E6%89%B9%E7%9B%B8%E5%85%B3%E5%86%85%E5%AE%B9%EF%BC%8C%E8%AF%B7%E8%BF%9B%E8%A1%8C%E4%BF%AE%E6%94%B9%EF%BC%9F)，可提供如下承诺书。若单位名称、经营范围涉及宗教和新闻单位必须提供资质。[下载模板](https://res.wx.qq.com/op_res/UJb3s5LQyYqUnIA2BsPdgrnpTfeC1CpyDxhZknOlKfRPIXv24Fl59Xth-Ah1jWaihsn2E-WVmYgJRtcbnWFbdQ)
 ```json
 [
 [
@@ -227,7 +227,7 @@
 ]
 ```
 #### 2）重庆市小程序不涉及前置审批承诺书
-若小程序服务类目和小程序名称不涉及前置审批相关内容，仅单位名称、经营范围涉及[前置审批关键字](/miniprogram/product/record/record_faq.md#%E4%B9%9D%E3%80%81%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%98%B5%E7%A7%B0%E7%9B%B8%E5%85%B3)，可提供如下承诺书。宗教和新闻类的主体必须提供资质。[下载模板](https://res.wx.qq.com/op_res/ybJ8Ltmizzub2udAQzUA5wXMa2eEX7rji5imwsP9udtMuW5XU5lRoFZvnS51x8vu7S-fxESUzjCKp_CYxNgHeQ)
+若小程序服务类目和小程序名称不涉及前置审批相关内容，仅单位名称、经营范围涉及[前置审批关键字](record_faq#%E4%B9%9D%E3%80%81%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%98%B5%E7%A7%B0%E7%9B%B8%E5%85%B3)，可提供如下承诺书。宗教和新闻类的主体必须提供资质。[下载模板](https://res.wx.qq.com/op_res/ybJ8Ltmizzub2udAQzUA5wXMa2eEX7rji5imwsP9udtMuW5XU5lRoFZvnS51x8vu7S-fxESUzjCKp_CYxNgHeQ)
 ```json
 [
 [
@@ -238,7 +238,7 @@
 ```
 ### 7. 山西
 #### 1）山西省小程序不涉及前置审批承诺书
-若小程序服务类目和小程序名称不涉及前置审批相关内容，仅单位名称、经营范围涉及[前置审批关键字](/miniprogram/product/record/record_faq.md#%E4%B9%9D%E3%80%81%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%98%B5%E7%A7%B0%E7%9B%B8%E5%85%B3)，可提供如下承诺书。宗教和新闻类的主体必须提供资质。[下载模板](https://res.wx.qq.com/op_res/ybJ8Ltmizzub2udAQzUA52yDxFqajTbLCJiIkOcTSI35Uu_IHcnEzgqh7_o-uqYjcRzpxA1xd0HiUyUx1IBoOQ)
+若小程序服务类目和小程序名称不涉及前置审批相关内容，仅单位名称、经营范围涉及[前置审批关键字](record_faq#%E4%B9%9D%E3%80%81%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%98%B5%E7%A7%B0%E7%9B%B8%E5%85%B3)，可提供如下承诺书。宗教和新闻类的主体必须提供资质。[下载模板](https://res.wx.qq.com/op_res/ybJ8Ltmizzub2udAQzUA52yDxFqajTbLCJiIkOcTSI35Uu_IHcnEzgqh7_o-uqYjcRzpxA1xd0HiUyUx1IBoOQ)
 ```json
 [
 [
@@ -249,7 +249,7 @@
 ```
 ### 8. 其他省份
 #### 1）小程序不涉及前置审批承诺书（普适版）
-若小程序服务类目和小程序名称不涉及前置审批相关内容，仅单位名称、经营范围涉及[前置审批关键字](/miniprogram/product/record/record_faq.md#%E4%B9%9D%E3%80%81%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%98%B5%E7%A7%B0%E7%9B%B8%E5%85%B3)，可提供如下承诺书。宗教和新闻类的主体必须提供资质。[下载模板](https://res.wx.qq.com/op_res/ybJ8Ltmizzub2udAQzUA517PLjwP9vAydVf0hEMBUVMTwoHW-SiS14cqwLe1QqJf4FOB4jIpMRPgYt9h8UNX6A)
+若小程序服务类目和小程序名称不涉及前置审批相关内容，仅单位名称、经营范围涉及[前置审批关键字](record_faq#%E4%B9%9D%E3%80%81%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%98%B5%E7%A7%B0%E7%9B%B8%E5%85%B3)，可提供如下承诺书。宗教和新闻类的主体必须提供资质。[下载模板](https://res.wx.qq.com/op_res/ybJ8Ltmizzub2udAQzUA517PLjwP9vAydVf0hEMBUVMTwoHW-SiS14cqwLe1QqJf4FOB4jIpMRPgYt9h8UNX6A)
 ```json
 [
 [

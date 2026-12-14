@@ -1,7 +1,4 @@
 Supported platforms on each builder OS • Build Automation
-Supported platforms on each builder OS
-Review supported platforms for each builder operating system in Unity Build Automation.
-Read time 1 minute
 The following table lists builder operating systems and the target platforms they support:
 Platform
 Windows 11 22H2

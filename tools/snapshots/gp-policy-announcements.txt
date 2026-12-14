@@ -1,5 +1,12 @@
 通告 - Play 管理中心帮助 跳到主要内容
 通告
+Developer Program announcement: December 9, 2026
+Policy Clarification
+We're clarifying our Deceptive Behavior policy to explicitly include government seals among the examples of prohibited deceptive items.
+Product Requirements We're expanding our Developer Program and introducing new Google Play Product Requirements to improve device performance, stability and a better overall user experience. You’ll have until February 15, 2027 to make sure your apps and games comply with the following requirements:
+Memory usage optimization
+Inefficient memory consumption degrades overall device performance, causing performance throttling and excessive memo…
+了解详情
 政策公告：2026 年 10 月 29 日
 自 2026 年 10 月 29 日起，您将有至少 30 天的时间来更新应用，使其符合下述新增的和更新后的政策规定。如需了解详情，请访问政策期限页面。
 新政策
